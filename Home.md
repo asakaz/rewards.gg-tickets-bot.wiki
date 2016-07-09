@@ -13,3 +13,6 @@ If you don't want to mute your whole computer's audio from the built in mute fun
 ![](http://image.prntscr.com/image/fd67d7dacfa5443893c152530a0a979a.png)
 This will be built into the program in the future. This is only for if you want to use other audio while running the bot. 
 
+So now, the website that runs in the bot shouldn't be making any noise at all and you can use your computer freely.
+![](http://image.prntscr.com/image/98d42cb9860f452a8df6222fca723e52.png)
+
