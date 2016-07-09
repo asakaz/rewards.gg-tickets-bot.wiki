@@ -1,0 +1,1 @@
+https://asakaz.github.io/rewards.gg-tickets-bot/
