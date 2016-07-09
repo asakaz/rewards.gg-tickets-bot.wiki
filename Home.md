@@ -1,5 +1,7 @@
 Welcome to the rewards.gg-tickets-bot wiki!
 
+## For more information visit our official page: https://asakaz.github.io/rewards.gg-tickets-bot/
+
 ![](http://image.prntscr.com/image/8e5a5cdfa9ae467a96cf92f7493766ef.png)
 
 ![](http://image.prntscr.com/image/85f884c662e649209708e06a2342f85d.png)
